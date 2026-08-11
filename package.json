@@ -1,0 +1,25 @@
+{
+  "name": "taskweaver",
+  "version": "1.0.0",
+  "description": "An AI-powered task decomposer that breaks big goals into actionable steps",
+  "main": "src/taskweaver.js",
+  "bin": {
+    "taskweaver": "src/taskweaver.js"
+  },
+  "scripts": {
+    "start": "node src/taskweaver.js",
+    "test": "node test/test.js",
+    "tracker": "node src/achievement-tracker.js",
+    "roadmap": "node src/achievement-tracker.js roadmap"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "cli",
+    "ai",
+    "developer-tools",
+    "taskweaver"
+  ]
+}
